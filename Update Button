@@ -1,0 +1,8 @@
+if(input.Order_Status == "Order Made")
+{
+	input.Order_Status = "In Transit";
+}
+else if(input.Order_Status == "In Transit")
+{
+	input.Order_Status = "Delivered";
+}
