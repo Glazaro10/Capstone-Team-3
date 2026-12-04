@@ -35,6 +35,7 @@ The application opens to the Main menu startup screen and lets the user select o
 - Invoices are visible from created Shipment orders.
 - Store locations are available to create accurate Shipment orders.
 - Product catalog has been updated to view accurate warehouse items.
+-  When creating a Shipment, quantity for products is now acccurate/visible to the user. 
 
 # Current Limitations
 - Product, invoice, and shipment data must be validated for accuracy and consistency.
@@ -66,27 +67,35 @@ The following tasks are available for future development. Team members should co
 - Implement or refine product search and filtering, if required.
 - Validate product data to reduce incomplete or incorrect entries.
 - Add a searchable list of product pictures into Zoho.
+- Add a manual product entry, along with choosing from the dropdown list when adding products to an order.
 ### Invoice Management
 - Refine and display the organization of invoice information.
 - Verify that invoice records contain required information.
 - Review relationships between invoices, products, and shipment records where applicable.
 - Improve invoice data validation and handling of missing information.
 - Ensure that the displayed invoice is accurate to Murco Walls current invoice.
+- Ensure that the QR code attached to the invoices leads to the correct place.
 ### Shipment Management
 - Complete and refine the Create Shipment Workflow.
 - Improve the All Shipments page for reviewing shipment records.
 - Validate required shipment information before records are saved.
 - Verify that shipment details are saved and displayed correctly.
+- Ensure that the connection between invoices and shipments correlates.
 ### Automation and Notifications
 - Implement shipping confirmation emails.
 - Verify that automated workflows run under the correct conditions.
 - Test notifications to ensure that the appropriate information is delivered to intended recipients.
+### Barcode Scanner
+- Allow it to scan products for the shipment page.
+- Ensure it is user-friendly.
+- Allow it to pull up invoices by scanning QR code.
+
 # Known Issues
 - Incorrect or incomplete product, invoice, or shipment data.
 - Unexpected behavior during Invoice creation.
 - Navigation or usability issues across application pages.
 - Confirmation emails are not yet fully implemented or tested.
-- When creating a Shipment, quantity for products is not acccurate/visible to user. 
+
 
 # Team Notes
 - Future tasks should be selected from this README and announced to the team before implementation.
